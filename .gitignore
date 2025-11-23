@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables - CRITICAL: Never commit these!
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+artifacts/
+cache/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hardhat
+typechain/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+
+# Logs
+*.log
+logs/
+
+# Private keys and sensitive data
+*.key
+*.pem
+private/
+secrets/
