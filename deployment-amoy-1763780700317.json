@@ -1,0 +1,11 @@
+{
+  "network": "amoy",
+  "chainId": 80002,
+  "contractAddress": "0xcBFa29919ea0D75bBBE9D2eefAc0fBB8C002187B",
+  "deployer": "0x26612effDbbC355EE414b59f0238cb98d3893f2d",
+  "tokenName": "Theron",
+  "tokenSymbol": "THRN",
+  "totalSupply": "10000000.0",
+  "decimals": "18",
+  "deploymentTime": "2025-11-22T03:05:00.317Z"
+}

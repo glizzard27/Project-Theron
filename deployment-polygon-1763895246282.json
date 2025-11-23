@@ -1,0 +1,11 @@
+{
+  "network": "polygon",
+  "chainId": 137,
+  "contractAddress": "0x776d4C46579CE386CAbCaEF0Cf9babefceaB611e",
+  "deployer": "0x74F8f3b1a57D502FCc41D95a5b2E70E1BfDDd5bF",
+  "tokenName": "Theron",
+  "tokenSymbol": "THRN",
+  "totalSupply": "1000000000.0",
+  "decimals": "18",
+  "deploymentTime": "2025-11-23T10:54:06.282Z"
+}
